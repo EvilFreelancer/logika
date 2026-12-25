@@ -1,6 +1,6 @@
 {
   "name": "logika",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Classical formal logic from G. Chelpanov's textbook: concepts, judgments, syllogisms, induction, fallacies, laws of thought. Two text modes — logical review (logika:review, analysis-only report) and argument fixing (rewrite with corrected logic) — plus solving logic textbook problems. Russian-language references distilled from the source book.",
   "author": {
     "name": "Pavel Rykov",
@@ -23,6 +23,9 @@
   "interface": {
     "displayName": "logika",
     "shortDescription": "Classical formal logic — review & fix arguments, syllogisms, fallacies (RU).",
+    "longDescription": "Analyze and improve arguments using classical formal logic, including syllogisms, induction and fallacies, with Russian-language references based on Chelpanov. Review mode reports logical issues without rewriting the text.",
+    "capabilities": ["Analyze arguments", "Identify logical fallacies", "Improve reasoning"],
+    "defaultPrompt": "Проверь логику моего рассуждения и укажи ошибки, не переписывая текст.",
     "developerName": "Pavel Rykov",
     "category": "Education",
     "websiteURL": "https://github.com/EvilFreelancer/logika"
