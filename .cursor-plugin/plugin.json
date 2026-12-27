@@ -1,7 +1,7 @@
 {
   "name": "logika",
   "displayName": "logika",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "description": "Classical formal logic from G. Chelpanov's textbook: concepts, judgments, syllogisms, induction, fallacies, laws of thought. Two text modes — logical review (logika:review, analysis-only report) and argument fixing (rewrite with corrected logic) — plus solving logic textbook problems. Includes Russian-language guides and a supplementary third-element check for causal claims.",
   "author": {
     "name": "Pavel Rykov",

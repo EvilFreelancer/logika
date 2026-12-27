@@ -42,7 +42,7 @@ Six guides cover Chelpanov's terminology. A seventh covers causal claims.
 
 **Docs**
 
-- [Конспект](docs/konspekt.md) по 26 главам с примерами и чек-листами;
+- [Конспект](docs/konspekt.md) по 26 главам с примерами и чек-листами. В главе XXII разобрана проверка гипотез, в главе XXIV - условия расчёта вероятности;
 - [Текст учебника](sources/chelpanov-1917.txt), 9-е издание 1917 года, 28 глав. В OCR возможны ошибки.
 
 **Why it matters**
