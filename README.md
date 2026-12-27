@@ -19,13 +19,13 @@
 - Building or reducing syllogisms, proving statements, or identifying logical errors.
 - Applying the laws of thought (identity, non-contradiction, excluded middle, sufficient reason).
 - Performing inductive reasoning using Mill's methods, analogies, or hypothesis evaluation.
-- Checking whether cause-effect claims are actually justified (rule of the third element; Goldratt-style «чтобы X, нужно Y, потому что Z»).
+- Checking the grounds for causal claims and distinguishing a useful measure from a necessary one.
 
 **Core workflow**
 
 1. Identify the argument structure: thesis, premises, conclusions.
 2. Determine the form of each inference (syllogism, conditional, disjunctive, immediate, induction, analogy).
-3. Load the appropriate reference files from `references/` and verify each step against the rules.
+3. Load the relevant guides from `references/`. For causal claims, look for independent evidence or a mechanism and check whether it supports the strength of the claim.
 4. Name every error (Russian + Latin) and produce the mode-specific output: report, fixed text, or solution.
 
 ### Reference files
@@ -110,5 +110,7 @@ For a copy without Git metadata, back up the incomplete folder and reinstall fro
 Part of **[rpa-skills](https://github.com/EvilFreelancer/rpa-skills)** — [Pavel Rykov](https://t.me/evilfreelancer)'s agent-skills collection (see [notes on vibe coding](https://t.me/evilfreelancer/1485) and the prompt collection [cursor-vibe-prompts](https://github.com/EvilFreelancer/cursor-vibe-prompts)).
 
 The six core guides draw on **G. Chelpanov's** classical formal-logic textbook «Учебник логики» (public domain). The OCR follows the [1917 edition](https://search.rsl.ru/ru/record/01003740060).
+
+The supplementary [causal guide](references/causal.md) adapts the third-element heuristic described in [PR #8](https://github.com/EvilFreelancer/logika/pull/8) in the context of Goldratt's thinking processes. It is not a rule from Chelpanov's textbook.
 
 Licensed under the MIT License — see [LICENSE](LICENSE).
