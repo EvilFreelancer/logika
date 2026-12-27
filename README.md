@@ -43,7 +43,7 @@ Six guides cover Chelpanov's terminology. A seventh covers causal claims.
 **Docs**
 
 - [Конспект](docs/konspekt.md) по 26 главам с примерами и чек-листами. В главе XXII разобрана проверка гипотез, в главе XXIV - условия расчёта вероятности;
-- [Текст учебника](sources/chelpanov-1917.txt), 9-е издание 1917 года, 28 глав. В OCR возможны ошибки.
+- [Текст учебника](source/README.md) в формате Markdown, 26 глав с иллюстрациями.
 
 **Why it matters**
 
@@ -97,7 +97,7 @@ skill="$HOME/.agents/skills/logika"
 [ -e "$skill/.git" ] && git -C "$skill" sparse-checkout disable
 ```
 
-For a copy without Git metadata, back up the incomplete folder and reinstall from the full archive or clone above. Before restarting Codex, look for `references/`, `docs/` and `sources/` alongside `SKILL.md`. The `references/` directory should contain all seven [reference files](#reference-files).
+For a copy without Git metadata, back up the incomplete folder and reinstall from the full archive or clone above. Before restarting Codex, look for `references/`, `docs/` and `source/` alongside `SKILL.md`. The `references/` directory should contain all seven [reference files](#reference-files).
 
 ## How to invoke
 
@@ -109,7 +109,7 @@ For a copy without Git metadata, back up the incomplete folder and reinstall fro
 
 Part of **[rpa-skills](https://github.com/EvilFreelancer/rpa-skills)** — [Pavel Rykov](https://t.me/evilfreelancer)'s agent-skills collection (see [notes on vibe coding](https://t.me/evilfreelancer/1485) and the prompt collection [cursor-vibe-prompts](https://github.com/EvilFreelancer/cursor-vibe-prompts)).
 
-The six core guides draw on **G. Chelpanov's** classical formal-logic textbook «Учебник логики» (public domain). The OCR follows the [1917 edition](https://search.rsl.ru/ru/record/01003740060).
+The six core guides draw on **G. Chelpanov's** classical formal-logic textbook «Учебник логики» (public domain). The [included text](source/README.md) and the [study notes](docs/konspekt.md) use the same chapter numbering.
 
 The supplementary [causal guide](references/causal.md) adapts the third-element heuristic described in [PR #8](https://github.com/EvilFreelancer/logika/pull/8) in the context of Goldratt's thinking processes. It is not a rule from Chelpanov's textbook.
 

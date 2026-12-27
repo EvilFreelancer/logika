@@ -25,7 +25,7 @@ logika/
 │  └─ review.md          # /logika:review plugin command (analysis-only mode)
 ├─ docs/
 │  └─ konspekt.md        # per-chapter конспект of the source textbook
-├─ sources/              # OCR text of Chelpanov's 1917 textbook
+├─ source/               # Chelpanov's textbook in Markdown (README.md) and illustrations (assets/)
 ├─ README.md             # human overview
 ├─ AGENTS.md             # this file
 └─ LICENSE
@@ -41,7 +41,7 @@ in the same commit.** Nothing here is allowed to drift.
 
 - `SKILL.md` (repo root) — **canonical**. The repo itself is the skill folder: copy or symlink the whole
   repository into `~/.claude/skills/logika/`, `~/.cursor/skills/logika/`, etc.
-- Bundled assets (`references/`, `docs/`, `sources/`) live next to it and are referenced by relative path.
+- Bundled assets (`references/`, `docs/`, `source/`) live next to it and are referenced by relative path.
 - The skill text and its `references/` are **in Russian** (terminology per Chelpanov); keep new material
   in Russian too.
 
