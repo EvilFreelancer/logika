@@ -27,14 +27,16 @@
 3. Load the appropriate reference files from `references/` and verify each step against the rules.
 4. Name every error (Russian + Latin) and produce the mode-specific output: report, fixed text, or solution.
 
-**Reference files** (in Russian, terminology per Chelpanov)
+### Reference files
 
-- `references/concepts.md` — понятия: классификация, определение, деление.
-- `references/judgments.md` — суждения: A/E/I/O, логический квадрат, распределённость, непосредственные умозаключения.
-- `references/syllogism.md` — силлогизм: фигуры и модусы, сведение, условные/разделительные, энтимемы и сориты.
-- `references/induction.md` — индукция: методы Милля, гипотеза, аналогия, классификация.
-- `references/errors.md` — каталог логических ошибок, софизмы и паралогизмы.
-- `references/laws.md` — четыре закона мышления.
+The six Russian-language guides use Chelpanov's terminology.
+
+- [`references/concepts.md`](references/concepts.md) — понятия: классификация, определение, деление.
+- [`references/judgments.md`](references/judgments.md) — суждения: A/E/I/O, логический квадрат, распределённость, непосредственные умозаключения.
+- [`references/syllogism.md`](references/syllogism.md) — силлогизм: фигуры и модусы, сведение, условные/разделительные, энтимемы и сориты.
+- [`references/induction.md`](references/induction.md) — индукция: методы Милля, гипотеза, аналогия, классификация.
+- [`references/errors.md`](references/errors.md) — каталог логических ошибок, софизмы и паралогизмы.
+- [`references/laws.md`](references/laws.md) — четыре закона мышления.
 
 **Docs**
 
@@ -71,10 +73,29 @@ coddy skills sync
 | Coddy         | `~/.coddy/skills/logika/`       |
 | Claude Code   | `~/.claude/skills/logika/`      |
 | Cursor        | `~/.cursor/skills/logika/`      |
-| OpenAI Codex  | `~/.codex/skills/logika/`       |
+| OpenAI Codex  | `~/.agents/skills/logika/`      |
 | Kimi Code CLI | `~/.kimi/skills/logika/`        |
 
 The directory name must match the `name` field in `SKILL.md`.
+
+### Codex standalone installation
+
+Logika uses the repository root as the skill directory. For a new installation, clone the full tree into an unused directory:
+
+```bash
+git clone --depth 1 https://github.com/EvilFreelancer/logika.git ~/.agents/skills/logika
+```
+
+Alternatively, pass `--repo EvilFreelancer/logika --path . --name logika --method download --dest "$HOME/.agents/skills"` to `$skill-installer`'s `install-skill-from-github.py`. This downloads the complete archive. If your setup uses `~/.codex/skills/`, use that directory instead of `~/.agents/skills/` throughout.
+
+**If `SKILL.md` is present but `references/` is missing**, a root-only sparse checkout may have excluded all subdirectories ([#3](https://github.com/EvilFreelancer/logika/issues/3)). For a dedicated Logika clone with sparse checkout enabled, restore the full tree:
+
+```bash
+skill="$HOME/.agents/skills/logika"
+[ -e "$skill/.git" ] && git -C "$skill" sparse-checkout disable
+```
+
+For a copy without Git metadata, back up the incomplete folder and reinstall from the full archive or clone above. Before restarting Codex, look for `references/`, `docs/` and `sources/` alongside `SKILL.md`. The `references/` directory should contain all six [reference files](#reference-files).
 
 ## How to invoke
 
