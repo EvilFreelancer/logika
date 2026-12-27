@@ -1,7 +1,7 @@
 {
   "name": "logika",
-  "version": "2.1.1",
-  "description": "Classical formal logic from G. Chelpanov's textbook: concepts, judgments, syllogisms, induction, fallacies, laws of thought. Two text modes — logical review (logika:review, analysis-only report) and argument fixing (rewrite with corrected logic) — plus solving logic textbook problems. Russian-language references distilled from the source book.",
+  "version": "2.1.2",
+  "description": "Classical formal logic from G. Chelpanov's textbook: concepts, judgments, syllogisms, induction, fallacies, laws of thought. Two text modes — logical review (logika:review, analysis-only report) and argument fixing (rewrite with corrected logic) — plus solving logic textbook problems. Includes Russian-language guides and a supplementary third-element check for causal claims.",
   "author": {
     "name": "Pavel Rykov",
     "email": "paul@drteam.rocks",
@@ -22,8 +22,8 @@
   "skills": "./",
   "interface": {
     "displayName": "logika",
-    "shortDescription": "Classical formal logic — review & fix arguments, syllogisms, fallacies (RU).",
-    "longDescription": "Analyze and improve arguments using classical formal logic, including syllogisms, induction and fallacies, with Russian-language references based on Chelpanov. Review mode reports logical issues without rewriting the text.",
+    "shortDescription": "Review and fix arguments, syllogisms and causal claims (RU).",
+    "longDescription": "Analyze and improve arguments using classical formal logic, including syllogisms, induction and fallacies, with Russian-language references based on Chelpanov. A separate guide checks the reasoning behind causal claims. Review mode reports logical issues without rewriting the text.",
     "capabilities": ["Analyze arguments", "Identify logical fallacies", "Improve reasoning"],
     "defaultPrompt": "Проверь логику моего рассуждения и укажи ошибки, не переписывая текст.",
     "developerName": "Pavel Rykov",

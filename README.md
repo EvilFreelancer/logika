@@ -19,21 +19,23 @@
 - Building or reducing syllogisms, proving statements, or identifying logical errors.
 - Applying the laws of thought (identity, non-contradiction, excluded middle, sufficient reason).
 - Performing inductive reasoning using Mill's methods, analogies, or hypothesis evaluation.
+- Checking the grounds for causal claims and distinguishing a useful measure from a necessary one.
 
 **Core workflow**
 
 1. Identify the argument structure: thesis, premises, conclusions.
 2. Determine the form of each inference (syllogism, conditional, disjunctive, immediate, induction, analogy).
-3. Load the appropriate reference files from `references/` and verify each step against the rules.
+3. Load the relevant guides from `references/`. For causal claims, look for independent evidence or a mechanism and check whether it supports the strength of the claim.
 4. Name every error (Russian + Latin) and produce the mode-specific output: report, fixed text, or solution.
 
 ### Reference files
 
-The six Russian-language guides use Chelpanov's terminology.
+Six guides cover Chelpanov's terminology. A seventh covers causal claims.
 
 - [`references/concepts.md`](references/concepts.md) — понятия: классификация, определение, деление.
 - [`references/judgments.md`](references/judgments.md) — суждения: A/E/I/O, логический квадрат, распределённость, непосредственные умозаключения.
 - [`references/syllogism.md`](references/syllogism.md) — силлогизм: фигуры и модусы, сведение, условные/разделительные, энтимемы и сориты.
+- [`references/causal.md`](references/causal.md) - обоснование причинно-следственных связей, правило третьего элемента.
 - [`references/induction.md`](references/induction.md) — индукция: методы Милля, гипотеза, аналогия, классификация.
 - [`references/errors.md`](references/errors.md) — каталог логических ошибок, софизмы и паралогизмы.
 - [`references/laws.md`](references/laws.md) — четыре закона мышления.
@@ -95,7 +97,7 @@ skill="$HOME/.agents/skills/logika"
 [ -e "$skill/.git" ] && git -C "$skill" sparse-checkout disable
 ```
 
-For a copy without Git metadata, back up the incomplete folder and reinstall from the full archive or clone above. Before restarting Codex, look for `references/`, `docs/` and `sources/` alongside `SKILL.md`. The `references/` directory should contain all six [reference files](#reference-files).
+For a copy without Git metadata, back up the incomplete folder and reinstall from the full archive or clone above. Before restarting Codex, look for `references/`, `docs/` and `sources/` alongside `SKILL.md`. The `references/` directory should contain all seven [reference files](#reference-files).
 
 ## How to invoke
 
@@ -107,6 +109,8 @@ For a copy without Git metadata, back up the incomplete folder and reinstall fro
 
 Part of **[rpa-skills](https://github.com/EvilFreelancer/rpa-skills)** — [Pavel Rykov](https://t.me/evilfreelancer)'s agent-skills collection (see [notes on vibe coding](https://t.me/evilfreelancer/1485) and the prompt collection [cursor-vibe-prompts](https://github.com/EvilFreelancer/cursor-vibe-prompts)).
 
-Reference material is distilled from **G. Chelpanov's** classical formal-logic textbook «Учебник логики» (public domain). The OCR follows the [1917 edition](https://search.rsl.ru/ru/record/01003740060).
+The six core guides draw on **G. Chelpanov's** classical formal-logic textbook «Учебник логики» (public domain). The OCR follows the [1917 edition](https://search.rsl.ru/ru/record/01003740060).
+
+The supplementary [causal guide](references/causal.md) adapts the third-element heuristic described in [PR #8](https://github.com/EvilFreelancer/logika/pull/8) in the context of Goldratt's thinking processes. It is not a rule from Chelpanov's textbook.
 
 Licensed under the MIT License — see [LICENSE](LICENSE).

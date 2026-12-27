@@ -49,7 +49,7 @@ in the same commit.** Nothing here is allowed to drift.
 
 When you bump the version, update it in **all** of these:
 
-- `SKILL.md` frontmatter (repo root).
+- `metadata.version` in the `SKILL.md` frontmatter (repo root).
 - `.claude-plugin/plugin.json`
 - `.cursor-plugin/plugin.json`
 - `.codex-plugin/plugin.json`
@@ -100,7 +100,8 @@ python3 -m json.tool .agents/plugins/marketplace.json >/dev/null && echo codex-o
 ```yaml
 ---
 name: logika
-version: <semver>          # major.minor.patch
+metadata:
+  version: "<semver>"       # major.minor.patch
 description: >
   When to use this skill and the triggers that should load it. Be specific — the agent uses this text
   to auto-select the skill.
